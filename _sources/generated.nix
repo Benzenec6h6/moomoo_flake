@@ -8,10 +8,10 @@
 {
   moomoo = {
     pname = "moomoo";
-    version = "16.44.28008";
+    version = "16.45.28108";
     src = fetchurl {
-      url = "https://softwaredownload.futustatic.com/moomoo_desktop_16.44.28008_amd64.deb";
-      sha256 = "sha256-QbwI942jXJx8uRohvAgT6ZGkv05vJLNcD2ze/36dcTo=";
+      url = "https://softwaredownload.futustatic.com/moomoo_desktop_16.45.28108_amd64.deb";
+      sha256 = "sha256-8zqm0WQ/Ng52sdwkc0hmeqlal7SWuufgwKWGsuk5sss=";
     };
   };
 }
