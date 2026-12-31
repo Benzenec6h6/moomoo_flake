@@ -8,10 +8,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-8zqm0WQ/Ng52sdwkc0hmeqlal7SWuufgwKWGsuk5sss=",
+            "sha256": "sha256-12cZmAzNXZJXTT6NynqWy3U7q0hUgCVlBadELBBkNh4=",
             "type": "url",
-            "url": "https://softwaredownload.futustatic.com/moomoo_desktop_16.45.28108_amd64.deb"
+            "url": "https://softwaredownload.futustatic.com/moomoo_desktop_16.46.28208_amd64.deb"
         },
-        "version": "16.45.28108"
+        "version": "16.46.28208"
     }
 }
